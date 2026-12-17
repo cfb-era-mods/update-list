@@ -1,11 +1,11 @@
 {
   "gameUpdateNotice": "TEST",
   "launcher": {
-    "version": "1.1.1",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.1.1/CFB-Mod-Launcher.zip",
-    "sha256": "0DD163BADF5426EDDA792BAFCC21306F21333E56DEB0E9A7F8DAB64F5E753249",
-    "size": 69093825,
-    "whatsNew": "Download now shows a progress bar, picks up where it stopped if the connection drops, checks free space, and adds the mod to the Mod Manager for you. The year list no longer turns white while the launcher is busy."
+    "version": "1.1.2",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.1.2/CFB-Mod-Launcher.zip",
+    "sha256": "3B30811A97FEE39ACD9E8B4B0A7269A1418126ADF28E24FBF2706217898D4071",
+    "size": 69095314,
+    "whatsNew": "Rosters: 20 years now have their own roster. Pick a year, press Download, then Play: the game starts with mods off and that year's roster."
   },
   "mods": [
     {
@@ -118,7 +118,8 @@
       "saves": [
         "ROSTER-2007V8",
         "DYNASTY-2007V8"
-      ]
+      ],
+      "rosterOnly": false
     },
     {
       "year": 2008,
