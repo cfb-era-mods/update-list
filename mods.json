@@ -9,6 +9,102 @@
   },
   "mods": [
     {
+      "year": 2000,
+      "title": "2000 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2000.zip",
+      "mirrors": [],
+      "sha256": "4B8F9326BA50FBF47E28BCFB208C5A55AFFB0062DF2AEED67D7F4916CBA5C9E2",
+      "size": 9887322,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2000"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2001,
+      "title": "2001 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2001.zip",
+      "mirrors": [],
+      "sha256": "6894EE1FD5CF6A849E547E89EEBFA59715C6320FE1C17615CCF271372B7C07AE",
+      "size": 9915959,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2001"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2002,
+      "title": "2002 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2002.zip",
+      "mirrors": [],
+      "sha256": "071C1D1FFD381FF5817C0C4F9B94F21716D78A18656E22B450479E55AFA19A92",
+      "size": 9921704,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2002"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2003,
+      "title": "2003 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2003.zip",
+      "mirrors": [],
+      "sha256": "3F2D8FC55AB7CEEE4E053C07C9B3416854FFC7251CF591F4C5003EFEC6E2B2BA",
+      "size": 9934593,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2003"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2004,
+      "title": "2004 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2004.zip",
+      "mirrors": [],
+      "sha256": "A72E2462848D900011CE72C1B42774F2AB3CEE7F1449E079C59AFBB07CA84E46",
+      "size": 9936461,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2004"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2005,
+      "title": "2005 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2005.zip",
+      "mirrors": [],
+      "sha256": "F7F91C4628DC3350159F74CD7F91C36DB45231C1BC513ECA87F9E8675F23E31F",
+      "size": 9934710,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2005"
+      ],
+      "rosterOnly": true
+    },
+    {
       "year": 2007,
       "title": "CFB 07",
       "version": "1.8.7.8",
@@ -23,6 +119,230 @@
         "ROSTER-2007V8",
         "DYNASTY-2007V8"
       ]
+    },
+    {
+      "year": 2008,
+      "title": "2008 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2008.zip",
+      "mirrors": [],
+      "sha256": "3A6930A63423D3C1CC37CA3A917623215A547142054789AA7279A831D7EF4E4D",
+      "size": 10004360,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2008"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2009,
+      "title": "2009 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2009.zip",
+      "mirrors": [],
+      "sha256": "23BA1A108FA3309EACF864104646CF499A075F64CC21C2B3C4F7DCB420556153",
+      "size": 9916715,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2009"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2010,
+      "title": "2010 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2010.zip",
+      "mirrors": [],
+      "sha256": "9FD80E84F1FBFAD39A925D1D96441DA3F966656CF3F781AEFCC46DEA74692A89",
+      "size": 9921878,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2010"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2011,
+      "title": "2011 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2011.zip",
+      "mirrors": [],
+      "sha256": "E0A91937ED400ECAF1059CB0CF33CABC7E6D5316E028C5C1A1F0C9CB59789563",
+      "size": 10084483,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2011"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2012,
+      "title": "2012 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2012.zip",
+      "mirrors": [],
+      "sha256": "62158FDEE287ADB8C48CBA20C9977FE0B60D39DEA32F1704FC6CDC3C8735B1D6",
+      "size": 10084408,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2012"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2013,
+      "title": "2013 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2013.zip",
+      "mirrors": [],
+      "sha256": "BF965FDD3A9FBD582FF416BABF586DA6DAC584FD3179FFAF459BFFFC1B2B4046",
+      "size": 10092723,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2013"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2014,
+      "title": "2014 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2014.zip",
+      "mirrors": [],
+      "sha256": "A659B5FAB6C0E1358F8FC23755ED46D4E73049EFA9EA594EDEED72ECFC8E49F1",
+      "size": 10071835,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2014"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2017,
+      "title": "2017 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2017.zip",
+      "mirrors": [],
+      "sha256": "A6EE839B5E459CB50E98558E43B2F53A22AF0D84FE14922BEAE2D9B1F7C68418",
+      "size": 10122776,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2017"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2018,
+      "title": "2018 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2018.zip",
+      "mirrors": [],
+      "sha256": "23AFF410B6D5F2A1EB8D548DE7BAB85805F40B56773ED3484672A3117DCEA314",
+      "size": 10106716,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2018"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2019,
+      "title": "2019 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2019.zip",
+      "mirrors": [],
+      "sha256": "275DE0ADB23A53337DF5C4C6C381B589664E3871146E90642FE40AA0B2C3B946",
+      "size": 10179171,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2019"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2021,
+      "title": "2021 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2021.zip",
+      "mirrors": [],
+      "sha256": "B5452EDE0E5FC632706CE886FA0D8B7CB700499DA08400569A77563947DCBDD5",
+      "size": 10231526,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2021"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2023,
+      "title": "2023 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2023.zip",
+      "mirrors": [],
+      "sha256": "72BCB1295F51EFC0AAC3B84AA2573A4B9B3B355D6BF1C192D1FBDD2CB45497E0",
+      "size": 10232074,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2023"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2024,
+      "title": "2024 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2024.zip",
+      "mirrors": [],
+      "sha256": "908A7F9C7487AA52FABB54BC3A4DC07F4B633FBC56D1BC94EC3459AA402E37CF",
+      "size": 10264562,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2024"
+      ],
+      "rosterOnly": true
+    },
+    {
+      "year": 2025,
+      "title": "2025 Roster",
+      "version": "1.0",
+      "versionText": "Roster v1.0",
+      "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/rosters-v1.0/ROSTER-2025.zip",
+      "mirrors": [],
+      "sha256": "DF5B196BAB87EC370F7D68111C8ACD33F6CD9F4C76F669B5927118C18CDEFE0A",
+      "size": 10260959,
+      "whatsNew": "",
+      "modFile": "",
+      "saves": [
+        "ROSTER-2025"
+      ],
+      "rosterOnly": true
     }
   ]
 }
