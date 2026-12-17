@@ -1,3 +1,22 @@
 {
-  "mods": []
+    "mods":  [
+                 {
+                     "year":  2007,
+                     "title":  "CFB 07",
+                     "version":  "1.8.7.8",
+                     "versionText":  "v1.8.7.8 · Roster/Dynasty v8",
+                     "download":  "https://github.com/cfb-era-mods/update-list/releases/download/cfb07-v1.8.7.8/CFB07_v1.8.7.8.zip",
+                     "mirrors":  [
+
+                                 ],
+                     "sha256":  "A16B35A2B1B7384B318AE4F5D20188F7E1EDE136F8363E8CE7C1CB5502004C01",
+                     "size":  311058056,
+                     "whatsNew":  "New roster file from UtahUtes32. Depth charts are good but still a work in progress.",
+                     "modFile":  "CFB07_v1.8.7.8.fbmod",
+                     "saves":  [
+                                   "ROSTER-2007V8",
+                                   "DYNASTY-2007V8"
+                               ]
+                 }
+             ]
 }
