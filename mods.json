@@ -1,5 +1,12 @@
 {
   "gameUpdateNotice": "TEST",
+  "launcher": {
+    "version": "1.1.1",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.1.1/CFB-Mod-Launcher.zip",
+    "sha256": "0DD163BADF5426EDDA792BAFCC21306F21333E56DEB0E9A7F8DAB64F5E753249",
+    "size": 69093825,
+    "whatsNew": "Download now shows a progress bar, picks up where it stopped if the connection drops, checks free space, and adds the mod to the Mod Manager for you. The year list no longer turns white while the launcher is busy."
+  },
   "mods": [
     {
       "year": 2007,
