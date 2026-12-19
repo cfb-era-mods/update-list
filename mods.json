@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.1",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.1/CFB-Mod-Launcher.zip",
-    "sha256": "DDA0F87F4CDACA6E2FA8CF4A7661C2389300BA940E1578EFE1A7C4D21AA241AA",
-    "size": 69111087,
-    "whatsNew": "New: Project COVID for 2020. Years with a new mod on the list now get their card automatically."
+    "version": "1.2.2",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.2/CFB-Mod-Launcher.zip",
+    "sha256": "F50170375B96CEE80CB1E94E5C8DBF9B90144174F77302674FB3092A754FF727",
+    "size": 69111390,
+    "whatsNew": "Mod makers now get credit on every year card. Project COVID: Loxqd. Rosters: CFB Era Mods."
   },
   "mods": [
     {
@@ -131,7 +131,8 @@
         "DYNASTY-2007V8"
       ],
       "rosterOnly": false,
-      "parts": []
+      "parts": [],
+      "credits": ""
     },
     {
       "year": 2008,
@@ -287,7 +288,8 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.001",
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.002",
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.003"
-      ]
+      ],
+      "credits": ""
     },
     {
       "year": 2017,
