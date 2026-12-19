@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.4",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.4/CFB-Mod-Launcher.zip",
-    "sha256": "03352B5245D9CAC37700E962752E88D9CC5E11E7C49B92E80710CF69ED2FDBF8",
-    "size": 69183082,
-    "whatsNew": "New app icon. The Publish button, the launcher-update bar and the loading screen no longer hide behind the Home page."
+    "version": "1.2.5",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.5/CFB-Mod-Launcher.zip",
+    "sha256": "73EC9DA15D0F0606C3C255E867FE060B891CC063C3DF175262459BB627A7B3A4",
+    "size": 69184910,
+    "whatsNew": "Tester builds can bring locked extra mods (the 2016 Historical Stadiums). Locked mods are removed from the Mod Manager as soon as the game is running."
   },
   "mods": [
     {
