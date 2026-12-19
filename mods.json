@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.1.3",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.1.3/CFB-Mod-Launcher.zip",
-    "sha256": "C32AFB15D8EE05D74158A5BC38C3E8E0CAE0B1F60DD1AEBA16EFC17C806AA932",
-    "size": 69096590,
-    "whatsNew": "New mods, rosters and warnings now reach your launcher within a few minutes instead of up to 20, even while it stays open."
+    "version": "1.2.0",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.0/CFB-Mod-Launcher.zip",
+    "sha256": "A7FAB4878BB391BB5675AB465C1DB11175510C09E0A2C73057265369400BFCF3",
+    "size": 69111004,
+    "whatsNew": "Tester codes: enter yours in Settings to get tester builds. Download all rosters at once. Coming soon cards for years still in the works. Report a problem button in Settings (makes a zip on your Desktop to send us)."
   },
   "mods": [
     {
@@ -21,7 +21,8 @@
       "saves": [
         "ROSTER-2000"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2001,
@@ -37,7 +38,8 @@
       "saves": [
         "ROSTER-2001"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2002,
@@ -53,7 +55,8 @@
       "saves": [
         "ROSTER-2002"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2003,
@@ -69,7 +72,8 @@
       "saves": [
         "ROSTER-2003"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2004,
@@ -85,7 +89,8 @@
       "saves": [
         "ROSTER-2004"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2005,
@@ -101,7 +106,8 @@
       "saves": [
         "ROSTER-2005"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2007,
@@ -118,7 +124,8 @@
         "ROSTER-2007V8",
         "DYNASTY-2007V8"
       ],
-      "rosterOnly": false
+      "rosterOnly": false,
+      "parts": []
     },
     {
       "year": 2008,
@@ -134,7 +141,8 @@
       "saves": [
         "ROSTER-2008"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2009,
@@ -150,7 +158,8 @@
       "saves": [
         "ROSTER-2009"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2010,
@@ -166,7 +175,8 @@
       "saves": [
         "ROSTER-2010"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2011,
@@ -182,7 +192,8 @@
       "saves": [
         "ROSTER-2011"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2012,
@@ -198,7 +209,8 @@
       "saves": [
         "ROSTER-2012"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2013,
@@ -214,7 +226,8 @@
       "saves": [
         "ROSTER-2013"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2014,
@@ -230,7 +243,8 @@
       "saves": [
         "ROSTER-2014"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2017,
@@ -246,7 +260,8 @@
       "saves": [
         "ROSTER-2017"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2018,
@@ -262,7 +277,8 @@
       "saves": [
         "ROSTER-2018"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2019,
@@ -278,7 +294,8 @@
       "saves": [
         "ROSTER-2019"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2021,
@@ -294,7 +311,8 @@
       "saves": [
         "ROSTER-2021"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2023,
@@ -310,7 +328,8 @@
       "saves": [
         "ROSTER-2023"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2024,
@@ -326,7 +345,8 @@
       "saves": [
         "ROSTER-2024"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     },
     {
       "year": 2025,
@@ -342,7 +362,8 @@
       "saves": [
         "ROSTER-2025"
       ],
-      "rosterOnly": true
+      "rosterOnly": true,
+      "parts": []
     }
   ]
 }
