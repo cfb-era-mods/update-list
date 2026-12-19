@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.0",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.0/CFB-Mod-Launcher.zip",
-    "sha256": "A7FAB4878BB391BB5675AB465C1DB11175510C09E0A2C73057265369400BFCF3",
-    "size": 69111004,
-    "whatsNew": "Tester codes: enter yours in Settings to get tester builds. Download all rosters at once. Coming soon cards for years still in the works. Report a problem button in Settings (makes a zip on your Desktop to send us)."
+    "version": "1.2.1",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.1/CFB-Mod-Launcher.zip",
+    "sha256": "DDA0F87F4CDACA6E2FA8CF4A7661C2389300BA940E1578EFE1A7C4D21AA241AA",
+    "size": 69111087,
+    "whatsNew": "New: Project COVID for 2020. Years with a new mod on the list now get their card automatically."
   },
   "mods": [
     {
