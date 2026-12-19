@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.6",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.6/CFB-Mod-Launcher.zip",
-    "sha256": "ECA99D44924DFCDC22488BA106647AE20DA42B7CD0875ADA0E95742003663C8F",
-    "size": 69185686,
-    "whatsNew": "Tester access is checked live: a tester code turned off stops opening builds already downloaded, and turned back on opens them again without a new download."
+    "version": "1.2.7",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.7/CFB-Mod-Launcher.zip",
+    "sha256": "0C3B267582042394026DBDA9B65622C15461F9B3D03DC2EC57824D3A005FDA2C",
+    "size": 69187294,
+    "whatsNew": "New: Reinstall clean on each year (takes its mods out of the Mod Manager, deletes its downloaded files and downloads it fresh; saves are kept). A year whose encrypted mod file is gone shows Download again instead of Play."
   },
   "mods": [
     {
