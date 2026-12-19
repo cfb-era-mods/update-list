@@ -24,8 +24,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2001,
@@ -44,8 +44,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2002,
@@ -64,8 +64,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2003,
@@ -84,8 +84,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2004,
@@ -104,8 +104,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2005,
@@ -124,35 +124,33 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2007,
       "title": "CFB 07",
-      "version": "1.8.7.29",
-      "versionText": "CFB 07 v1.8.7.29",
+      "version": "1.8.7.30",
+      "versionText": "CFB 07 v1.8.7.30",
       "download": "",
       "mirrors": [],
-      "sha256": "8AAF1EC39982237316353C9E81B8608BF006D7EA28C0E4210BA13D799DD24435",
-      "size": 288372204,
-      "whatsNew": "New version 1.8.7.29 with roster V9. The Idaho Kibbie Dome stadium now comes with CFB 07 and is always on.",
-      "modFile": "CFB07_v1.8.7.29.mod",
+      "sha256": "20DA4E23A96C52D4D44DD8D263DF18A1AE28552CD6487FBDB016E40472C17937",
+      "size": 288256140,
+      "whatsNew": "Idaho over NDSU v3 with the Kibbie Dome built in. Roster V9.",
+      "modFile": "CFB07_v1.8.7.30.mod",
       "saves": [
         "ROSTER-2007V9",
         "DYNASTY-2007V8"
       ],
       "rosterOnly": false,
       "parts": [
-        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.29/CFB07-v1.8.7.29.zip.001",
-        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.29/CFB07-v1.8.7.29.zip.002",
-        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.29/CFB07-v1.8.7.29.zip.003"
+        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.30/CFB07-v1.8.7.30.zip.001",
+        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.30/CFB07-v1.8.7.30.zip.002",
+        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.30/CFB07-v1.8.7.30.zip.003"
       ],
-      "extraMods": [
-        "Idaho Kibbie Dome - NDSU Generic06 v2.9.mod"
-      ],
-      "credits": "UtahUtes32 · project fix by Ace",
-      "published": "2026-12-19T17:53:08Z"
+      "extraMods": [],
+      "published": "2026-12-19T18:08:16.3047748Z",
+      "credits": "UtahUtes32 · project fix by Ace"
     },
     {
       "year": 2008,
@@ -171,8 +169,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2009,
@@ -191,8 +189,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2010,
@@ -211,8 +209,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2011,
@@ -231,8 +229,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2012,
@@ -251,8 +249,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2013,
@@ -271,8 +269,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2014,
@@ -291,8 +289,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2016,
@@ -324,8 +322,8 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.003"
       ],
       "extraMods": [],
-      "credits": "",
-      "published": "2026-12-19T08:00:57Z"
+      "published": "2026-12-19T08:00:57Z",
+      "credits": ""
     },
     {
       "year": 2017,
@@ -344,8 +342,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2018,
@@ -364,8 +362,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2019,
@@ -384,8 +382,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2020,
@@ -408,8 +406,8 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.003"
       ],
       "extraMods": [],
-      "credits": "Loxqd",
-      "published": "2026-12-19T11:16:09Z"
+      "published": "2026-12-19T11:16:09Z",
+      "credits": "Loxqd"
     },
     {
       "year": 2021,
@@ -428,8 +426,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2023,
@@ -448,8 +446,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2024,
@@ -468,8 +466,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2025,
@@ -488,8 +486,8 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
-      "credits": "CFB Era Mods",
-      "published": "2026-12-17T23:18:10Z"
+      "published": "2026-12-17T23:18:10Z",
+      "credits": "CFB Era Mods"
     }
   ],
   "news": [],
