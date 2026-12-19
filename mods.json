@@ -22,7 +22,8 @@
         "ROSTER-2000"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2001,
@@ -39,7 +40,8 @@
         "ROSTER-2001"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2002,
@@ -56,7 +58,8 @@
         "ROSTER-2002"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2003,
@@ -73,7 +76,8 @@
         "ROSTER-2003"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2004,
@@ -90,7 +94,8 @@
         "ROSTER-2004"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2005,
@@ -107,7 +112,8 @@
         "ROSTER-2005"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2007,
@@ -142,7 +148,8 @@
         "ROSTER-2008"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2009,
@@ -159,7 +166,8 @@
         "ROSTER-2009"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2010,
@@ -176,7 +184,8 @@
         "ROSTER-2010"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2011,
@@ -193,7 +202,8 @@
         "ROSTER-2011"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2012,
@@ -210,7 +220,8 @@
         "ROSTER-2012"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2013,
@@ -227,7 +238,8 @@
         "ROSTER-2013"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2014,
@@ -244,7 +256,8 @@
         "ROSTER-2014"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2016,
@@ -291,7 +304,8 @@
         "ROSTER-2017"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2018,
@@ -308,7 +322,8 @@
         "ROSTER-2018"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2019,
@@ -325,7 +340,8 @@
         "ROSTER-2019"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2020,
@@ -346,7 +362,8 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.001",
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.002",
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.003"
-      ]
+      ],
+      "credits": "Loxqd"
     },
     {
       "year": 2021,
@@ -363,7 +380,8 @@
         "ROSTER-2021"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2023,
@@ -380,7 +398,8 @@
         "ROSTER-2023"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2024,
@@ -397,7 +416,8 @@
         "ROSTER-2024"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     },
     {
       "year": 2025,
@@ -414,7 +434,8 @@
         "ROSTER-2025"
       ],
       "rosterOnly": true,
-      "parts": []
+      "parts": [],
+      "credits": "CFB Era Mods"
     }
   ]
 }
