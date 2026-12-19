@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.5",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.5/CFB-Mod-Launcher.zip",
-    "sha256": "73EC9DA15D0F0606C3C255E867FE060B891CC063C3DF175262459BB627A7B3A4",
-    "size": 69184910,
-    "whatsNew": "Tester builds can bring locked extra mods (the 2016 Historical Stadiums). Locked mods are removed from the Mod Manager as soon as the game is running."
+    "version": "1.2.6",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.6/CFB-Mod-Launcher.zip",
+    "sha256": "ECA99D44924DFCDC22488BA106647AE20DA42B7CD0875ADA0E95742003663C8F",
+    "size": 69185686,
+    "whatsNew": "Tester access is checked live: a tester code turned off stops opening builds already downloaded, and turned back on opens them again without a new download."
   },
   "mods": [
     {
