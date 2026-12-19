@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.2",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.2/CFB-Mod-Launcher.zip",
-    "sha256": "F50170375B96CEE80CB1E94E5C8DBF9B90144174F77302674FB3092A754FF727",
-    "size": 69111390,
-    "whatsNew": "Mod makers now get credit on every year card. Project COVID: Loxqd. Rosters: CFB Era Mods."
+    "version": "1.2.3",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.3/CFB-Mod-Launcher.zip",
+    "sha256": "91856A25720D2F82251F5DA2E8284508D60B35A72CEBBC8AFF2E77D4F7067707",
+    "size": 69120831,
+    "whatsNew": "New Home page: continue playing, updates and downloads, what's new and who made each mod. Play stays in view when the window isn't full screen. Mods can now come with extras like stadiums."
   },
   "mods": [
     {
@@ -24,6 +24,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -44,6 +45,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -64,6 +66,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -84,6 +87,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -104,6 +108,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -124,6 +129,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -149,11 +155,11 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.30/CFB07-v1.8.7.30.zip.003"
       ],
       "extraMods": [],
-      "published": "2026-12-19T18:08:16.3047748Z",
-      "credits": "UtahUtes32 · project fix by Ace",
       "dropMods": [
         "Idaho Kibbie Dome - NDSU Generic06 v2.9.mod"
-      ]
+      ],
+      "published": "2026-12-19T18:08:16.3047748Z",
+      "credits": "UtahUtes32 · project fix by Ace"
     },
     {
       "year": 2008,
@@ -172,6 +178,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -192,6 +199,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -212,6 +220,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -232,6 +241,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -252,6 +262,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -272,6 +283,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -292,6 +304,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -325,6 +338,7 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.003"
       ],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-19T08:00:57Z",
       "credits": ""
     },
@@ -345,6 +359,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -365,6 +380,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -385,6 +401,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -409,6 +426,7 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.003"
       ],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-19T11:16:09Z",
       "credits": "Loxqd"
     },
@@ -429,6 +447,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -449,6 +468,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -469,6 +489,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     },
@@ -489,6 +510,7 @@
       "rosterOnly": true,
       "parts": [],
       "extraMods": [],
+      "dropMods": [],
       "published": "2026-12-17T23:18:10Z",
       "credits": "CFB Era Mods"
     }
