@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.1.2",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.1.2/CFB-Mod-Launcher.zip",
-    "sha256": "3B30811A97FEE39ACD9E8B4B0A7269A1418126ADF28E24FBF2706217898D4071",
-    "size": 69095314,
-    "whatsNew": "Rosters: 20 years now have their own roster. Pick a year, press Download, then Play: the game starts with mods off and that year's roster."
+    "version": "1.1.3",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.1.3/CFB-Mod-Launcher.zip",
+    "sha256": "C32AFB15D8EE05D74158A5BC38C3E8E0CAE0B1F60DD1AEBA16EFC17C806AA932",
+    "size": 69096590,
+    "whatsNew": "New mods, rosters and warnings now reach your launcher within a few minutes instead of up to 20, even while it stays open."
   },
   "mods": [
     {
