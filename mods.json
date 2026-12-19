@@ -23,6 +23,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -41,6 +42,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -59,6 +61,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -77,6 +80,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -95,6 +99,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -113,26 +118,34 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
       "year": 2007,
       "title": "CFB 07",
-      "version": "1.8.7.8",
-      "versionText": "v1.8.7.8 · Roster/Dynasty v8",
-      "download": "https://github.com/cfb-era-mods/update-list/releases/download/cfb07-v1.8.7.8/CFB07_v1.8.7.8.zip",
+      "version": "1.8.7.29",
+      "versionText": "CFB 07 v1.8.7.29",
+      "download": "",
       "mirrors": [],
-      "sha256": "A16B35A2B1B7384B318AE4F5D20188F7E1EDE136F8363E8CE7C1CB5502004C01",
-      "size": 311058056,
-      "whatsNew": "New roster file from UtahUtes32. Depth charts are good but still a work in progress.",
-      "modFile": "CFB07_v1.8.7.8.fbmod",
+      "sha256": "8AAF1EC39982237316353C9E81B8608BF006D7EA28C0E4210BA13D799DD24435",
+      "size": 288372204,
+      "whatsNew": "New version 1.8.7.29 with roster V9. The Idaho Kibbie Dome stadium now comes with CFB 07 and is always on.",
+      "modFile": "CFB07_v1.8.7.29.mod",
       "saves": [
-        "ROSTER-2007V8",
+        "ROSTER-2007V9",
         "DYNASTY-2007V8"
       ],
       "rosterOnly": false,
-      "parts": [],
-      "credits": ""
+      "parts": [
+        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.29/CFB07-v1.8.7.29.zip.001",
+        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.29/CFB07-v1.8.7.29.zip.002",
+        "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2007-v1.8.7.29/CFB07-v1.8.7.29.zip.003"
+      ],
+      "extraMods": [
+        "Idaho Kibbie Dome - NDSU Generic06 v2.9.mod"
+      ],
+      "credits": "UtahUtes32 · project fix by Ace"
     },
     {
       "year": 2008,
@@ -150,6 +163,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -168,6 +182,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -186,6 +201,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -204,6 +220,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -222,6 +239,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -240,6 +258,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -258,6 +277,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -289,6 +309,7 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.002",
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/tester-2016-v18.91/Saturday16-tester-v18.91.zip.003"
       ],
+      "extraMods": [],
       "credits": ""
     },
     {
@@ -307,6 +328,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -325,6 +347,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -343,6 +366,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -365,6 +389,7 @@
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.002",
         "https://raw.githubusercontent.com/cfb-era-mods/update-list/mod-2020-v1.0/ProjectCOVID-v1.0.zip.003"
       ],
+      "extraMods": [],
       "credits": "Loxqd"
     },
     {
@@ -383,6 +408,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -401,6 +427,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -419,6 +446,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     },
     {
@@ -437,6 +465,7 @@
       ],
       "rosterOnly": true,
       "parts": [],
+      "extraMods": [],
       "credits": "CFB Era Mods"
     }
   ]
