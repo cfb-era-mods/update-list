@@ -537,5 +537,9 @@
     }
   ],
   "news": [],
-  "links": []
+  "links": [],
+  "community": {
+    "url": "https://jewbvqftlgyzuauxffvy.supabase.co",
+    "key": "sb_publishable_4YlAQ-cDQ5b8bMLt9xPK8Q_MvQaS5s8"
+  }
 }
