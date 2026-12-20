@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.8",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.8/CFB-Mod-Launcher.zip",
-    "sha256": "AE28F20B44199F3D7BE6BCBC6F86A704ED1723647F491C6DAC4A300FB83C822E",
-    "size": 69203785,
-    "whatsNew": "New on Home: pick a player name and favourite team (with its logo), see who is online and what they are playing, and the time-played rankings. Joining is optional; only your name, team and play stats are shared."
+    "version": "1.2.9",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.9/CFB-Mod-Launcher.zip",
+    "sha256": "F10B39A213FFD4D90CC1F6095D7CD68868E8EE4CBEBE7EAB120D21890A75B353",
+    "size": 69204085,
+    "whatsNew": "Fix: tester access to built-in add-ons (Retro BUM) now updates online, so access turned on after you installed works without reinstalling. The log says why when an add-on is not added."
   },
   "mods": [
     {
@@ -542,5 +542,6 @@
   "community": {
     "url": "https://jewbvqftlgyzuauxffvy.supabase.co",
     "key": "sb_publishable_4YlAQ-cDQ5b8bMLt9xPK8Q_MvQaS5s8"
-  }
+  },
+  "addonLocks": {}
 }
