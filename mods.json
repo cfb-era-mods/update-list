@@ -543,5 +543,16 @@
     "url": "https://jewbvqftlgyzuauxffvy.supabase.co",
     "key": "sb_publishable_4YlAQ-cDQ5b8bMLt9xPK8Q_MvQaS5s8"
   },
-  "addonLocks": {}
+  "addonLocks": {
+    "Retro BUM v19.4.mod.locked": {
+      "open": false,
+      "salt": "E/C3tUCuR3vdg6QMxdbinw==",
+      "keys": [
+        "xA/3z7243ZuSXCkVvoHCMqhmRQp8x2E/rojX4fVFxL1peqR5irDkAdQtCupzJmQP20fdYzzQs7O2I6q+",
+        "ADxjfep+5El4O3eEqtVUd2guTabbll/Kjh+da9+QiGfwS589hq2nChfH2WPT0bOzag4XUv9zlLjbWzpy",
+        "pizpUAmsUluiNLLHNx2YjP2k5d24ib/x3bEhSEGEXm7gmjXXXg/6GQVVcW3KVsNeIVpxmiD/BFHYR+8l",
+        "d+P5tVsXJzAkhKBCWLi+KtN/N33vzxdfk/wU2cUud9syi/k/EvacGf+o3MteYqDEZsDGXH04RO5wfp9d"
+      ]
+    }
+  }
 }
