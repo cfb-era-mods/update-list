@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.2.7",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.7/CFB-Mod-Launcher.zip",
-    "sha256": "0C3B267582042394026DBDA9B65622C15461F9B3D03DC2EC57824D3A005FDA2C",
-    "size": 69187294,
-    "whatsNew": "New: Reinstall clean on each year (takes its mods out of the Mod Manager, deletes its downloaded files and downloads it fresh; saves are kept). A year whose encrypted mod file is gone shows Download again instead of Play."
+    "version": "1.2.8",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.2.8/CFB-Mod-Launcher.zip",
+    "sha256": "AE28F20B44199F3D7BE6BCBC6F86A704ED1723647F491C6DAC4A300FB83C822E",
+    "size": 69203785,
+    "whatsNew": "New on Home: pick a player name and favourite team (with its logo), see who is online and what they are playing, and the time-played rankings. Joining is optional; only your name, team and play stats are shared."
   },
   "mods": [
     {
