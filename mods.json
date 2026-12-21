@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.3.2",
-    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.3.2/CFB-Mod-Launcher.zip",
-    "sha256": "3A63F722E06DC7459B78E81FE38C6F19ACCCD5E4D46EDA3C267118EB16D9073B",
-    "size": 69218323,
-    "whatsNew": "New Stadiums button on years with stadium packs: pick which packs load, or none, so the game loads faster. Small fixes."
+    "version": "1.3.3",
+    "download": "https://raw.githubusercontent.com/cfb-era-mods/update-list/launcher-v1.3.3/CFB-Mod-Launcher.zip",
+    "sha256": "5239A43B41F6A5FC8619E0822A3FC543A892DE17438B60BFB3B490A10FFDF6FB",
+    "size": 69220059,
+    "whatsNew": "Fixes years asking to download again when you already have the newest version. Testers: Retro BUM v21.2, and a Check Retro BUM button in Settings."
   },
   "mods": [
     {
@@ -584,5 +584,6 @@
       "gFLRWF5Bc9MLiRfe6AV9Oa1NC6Hr6n8I/krTcLSekzBEEfXVTnzEn1urlF+9cBLfEMguhDK8sJrmbt0N",
       "hebMA9zx8QMAOPoVmF+WSQWJXZMVVza9WnYVZrFYBRhlV4pGzIhMnLHzyvDGO8FnT0+/v8I4vpnPDujI"
     ]
-  }
+  },
+  "addonVersions": {}
 }
